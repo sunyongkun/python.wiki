@@ -5,7 +5,7 @@ https://matplotlib.org/gallery/subplots_axes_and_figures/two_scales.html#sphx-gl
 * 坐标轴刻度的字体大小  
 [matplotlib.pyplot.tick_params](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.tick_params.html#matplotlib.pyplot.tick_params)  
 ax1.tick_params(axis='y', labelcolor=color, labelsize=23)
-* legend标签的设置
+* legend标签的设置  
 https://matplotlib.org/api/pyplot_api.html#matplotlib.pyplot.legend
 
 **python+matplotlib绘图线条类型、颜色、散点类型**
