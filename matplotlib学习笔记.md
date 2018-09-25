@@ -1,10 +1,9 @@
-**python+matplotlib各种形式的例子**
+**python+matplotlib各种形式的例子**  
 https://matplotlib.org/gallery/index.html
 * 两个纵坐标刻度 
 https://matplotlib.org/gallery/subplots_axes_and_figures/two_scales.html#sphx-glr-gallery-subplots-axes-and-figures-two-scales-py
 * 坐标轴刻度的字体大小  
-[matplotlib.pyplot.tick_params](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.tick_params.html#matplotlib.pyplot.tick_params)
-
+[matplotlib.pyplot.tick_params](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.tick_params.html#matplotlib.pyplot.tick_params)  
 ax1.tick_params(axis='y', labelcolor=color, labelsize=23)
 
 **python+matplotlib绘图线条类型、颜色、散点类型**
